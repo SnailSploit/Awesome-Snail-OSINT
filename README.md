@@ -241,7 +241,6 @@ The original awesome-list resource directory is preserved below. Its current Atl
 
 - [Freefullrss.com](https://www.freefullrss.com)
 - [Mross.it](https://mross.it)
-- [Feeddigest.com](https://feeddigest.com)
 - [Feed43](https://feed43.com)
 - [FiveFilters Feed Creator](https://fivefilters.org)
 - [FetchRSS](https://fetchrss.com)
@@ -299,8 +298,8 @@ The original awesome-list resource directory is preserved below. Its current Atl
 
 ## Identifying Combatant Affiliation
 
-- [How to Digitally Verify Combatant Affiliation (Bellingcat)](https://www.bellingcat.com/resources/2021/02/11/how-to-digitally-verify-combatant-affiliation-in-middle-east-conflicts)
-- [Syrian Opposition Factions (Bellingcat)](https://www.bellingcat.com/resources/2021/02/11/syrian-opposition-factions-in-the-syrian-civil-war)
+- [How to Digitally Verify Combatant Affiliation (Bellingcat)](https://www.bellingcat.com/resources/how-tos/2018/07/09/digitally-verify-middle-east-conflicts)
+- [Syrian Opposition Factions (Bellingcat)](https://www.bellingcat.com/news/mena/2016/08/13/syrian-opposition-factions-in-the-syrian-civil-war)
 - [Camopedia](https://www.camopedia.org)
 - [Camouflage Index](https://camouflageindex.camouflagesociety.org/index-2.html)
 - [UniformInsignia.org](https://uniforminsignia.org)
@@ -460,7 +459,6 @@ The original awesome-list resource directory is preserved below. Its current Atl
 - [CallerID Test](https://calleridtest.com)
 - [Reverse Phone Lookup (Whitepages)](https://www.whitepages.com)
 - [Free Carrier Lookup](https://freecarrierlookup.com)
-- [Who Called Me](https://whocalledme.co.uk)
 - [OpenCNAM](https://www.opencnam.com)
 - [Reverse Phone Lookup (Spokeo)](https://www.spokeo.com/reverse-phone-lookup)
 - [Numberway](https://www.numberway.com)
@@ -533,7 +531,6 @@ The original awesome-list resource directory is preserved below. Its current Atl
 - [Random Face Generator](https://generated.photos)
 - [Credit Card Generator](https://www.getcreditcardgenerator.com)
 - [PIC/CIC Code Database](https://www.uktradeinfo.com)
-- [SIN Generator](https://www.fakeid.co)
 - [ABA Generator](https://www.ababank.com)
 - [VIN Generator](https://www.vindecoderz.com)
 - [NINO Generator](https://www.nino.co.uk)
@@ -541,14 +538,12 @@ The original awesome-list resource directory is preserved below. Its current Atl
 - [IID Generator by Georgy Bunin](https://www.georgybunin.com)
 - [GUID/UUID and Short GUID Generator](https://www.guidgenerator.com)
 - [Nano ID CC](https://www.shortid.cc)
-- [Generate SA ID Numbers](https://www.fakeid.co)
 - [Decoding Social Security Numbers](https://www.socialsecuritydecoded.com)
 - [Driver's License Number Calculator](https://www.driverslicensecalculator.com)
 - [Dating Profile Generator](https://www.fakedatingprofile.com)
 - [Fake Identity Generator](https://www.fakenamegenerator.com)
 - [Fake Company Name Generator](https://www.fakecompanyname.com)
 - [Twitter Profile Generator](https://www.faketwitterprofile.com)
-- [Fake TikTok Profile Generator](https://www.faketiktokprofile.com)
 - [Fake YouTube Channel Generator](https://www.fakeyoutubechannel.com)
 - [Resume Builder](https://resume.io)
 
