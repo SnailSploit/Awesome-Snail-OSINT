@@ -870,6 +870,7 @@ services.certificate:"example.com"
 
 - [Social Blade (Instagram Analytics)](https://socialblade.com/instagram)
 - [IGDataHub (follower-count history and profile stats)](https://igdatahub.com/)
+- [igtrackr (public profile engagement analytics; free account, 1 analysis a day, paid Pro)](https://igtrackr.com/)
 
 ---
 
