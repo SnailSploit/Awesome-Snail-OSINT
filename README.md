@@ -566,6 +566,7 @@ The original awesome-list resource directory is preserved below. Its current Atl
 - [Tokenview](https://tokenview.com)
 - [Checkbitcoinaddress](https://checkbitcoinaddress.com)
 - [Etherscan](https://etherscan.io)
+- [Nanexplorer](https://nanexplorer.com) - Block explorer for Nano (XNO) accounts, blocks and representatives.
 - [CoinGecko](https://www.coingecko.com)
 - [Bitcoin.com](https://www.bitcoin.com)
 - [Blockchain.info](https://www.blockchain.info)
