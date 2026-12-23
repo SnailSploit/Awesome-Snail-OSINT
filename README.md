@@ -180,6 +180,7 @@ The original awesome-list resource directory is preserved below. Its current Atl
 - [cl0q](https://cl0q.com)
 - [Whatoblock (honeypot-observed scanner and botnet IP lookup)](https://whatoblock.com/)
 - [ScanMalware (URL scans in isolated environments, AI scam-type labels on suspicious pages; past scans searchable by domain, IP, ASN, JARM or favicon hash)](https://scanmalware.com/)
+- [Scanify (single-link checks with redirect chain, domain age, page screenshot and a verdict; one free scan a day without an account)](https://scanify.to/)
 
 ---
 
