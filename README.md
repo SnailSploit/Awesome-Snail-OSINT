@@ -918,6 +918,7 @@ services.certificate:"example.com"
 ## Document Validation
 
 - [Document Validation ID Passport (EdisonTD)](https://www.edisontd.com/document-validation)
+- [PDF Redaction & Metadata Leak Checker (MIT zero-upload browser tool for inspecting flawed black-box redactions, XMP/Info metadata, and incremental PDF revisions)](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/redaction-checker.html)
 
 ---
 
