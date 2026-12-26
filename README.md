@@ -514,6 +514,7 @@ The original awesome-list resource directory is preserved below. Its current Atl
 - [Socialscan](https://socialscan.com)
 - [twtData (X/Twitter follower, following and tweet export; free trends archive)](https://twtdata.com/)
 - [TKMetrics (TikTok creator stats and average views)](https://tkmetrics.com/)
+- [Unduhku (browser-based TikTok video, muted MP4, audio and Photo Mode slide downloader)](https://unduhku.com/) — free, no login; downloads run in the browser without server storage.
 
 ---
 
