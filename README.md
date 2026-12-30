@@ -568,6 +568,7 @@ The original awesome-list resource directory is preserved below. Its current Atl
 - [Etherscan](https://etherscan.io)
 - [Nanexplorer](https://nanexplorer.com) - Block explorer for Nano (XNO) accounts, blocks and representatives.
 - [CoinGecko](https://www.coingecko.com)
+- [DexPaprika](https://dexpaprika.com) - Look up tokens and liquidity pools on decentralized exchanges by contract address, across 30+ blockchains.
 - [Bitcoin.com](https://www.bitcoin.com)
 - [Blockchain.info](https://www.blockchain.info)
 
