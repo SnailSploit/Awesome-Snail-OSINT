@@ -384,6 +384,7 @@ The original awesome-list resource directory is preserved below. Its current Atl
 - [GeoNames](https://www.geonames.org)
 - [Dual Maps (Mapchannels)](https://www.mapchannels.com/DualMaps.aspx)
 - [MapChecking](https://www.mapchecking.com)
+- [Gangway AIS](https://gangwayais.com/) — Live AIS vessel chart, open without an account. Look up where a vessel was last heard and which port she came from, or read a replay of the AIS record of a recent incident at sea.
 
 ---
 
