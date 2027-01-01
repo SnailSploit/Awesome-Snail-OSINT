@@ -570,6 +570,7 @@ The original awesome-list resource directory is preserved below. Its current Atl
 - [CoinGecko](https://www.coingecko.com)
 - [Bitcoin.com](https://www.bitcoin.com)
 - [Blockchain.info](https://www.blockchain.info)
+- [XMRList AML Check](https://xmrlist.com/tools/aml-check) - Screens Bitcoin, Litecoin, TRON and EVM addresses against OFAC, stablecoin freeze and ransomware lists.
 
 ---
 
