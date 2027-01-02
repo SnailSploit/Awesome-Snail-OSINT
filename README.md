@@ -384,6 +384,7 @@ The original awesome-list resource directory is preserved below. Its current Atl
 - [GeoNames](https://www.geonames.org)
 - [Dual Maps (Mapchannels)](https://www.mapchannels.com/DualMaps.aspx)
 - [MapChecking](https://www.mapchecking.com)
+- [Max Intel Dashcam Route Finder](https://maxintel.org/dashcam-route-finder.html) - Matches the turns in a driving video to roads in a town you pick. Free, runs in the browser.
 
 ---
 
